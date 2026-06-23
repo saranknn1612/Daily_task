@@ -1,0 +1,85 @@
+{
+  "cookies": [
+    {
+      "name": "JSESSIONID",
+      "value": "EFAA64527F6EDC2FA00DCCD7FDA395C5.jvm1",
+      "domain": "leaftaps.com",
+      "path": "/opentaps",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "OFBiz.Visitor",
+      "value": "217342",
+      "domain": "leaftaps.com",
+      "path": "/",
+      "expires": 1813751160,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_BFM17W6LPR",
+      "value": "GS2.1.s1782215160$o1$g0$t1782215160$j60$l0$h0",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1845287160,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_XC5DRQT2CH",
+      "value": "GS2.1.s1782215160$o1$g0$t1782215160$j60$l0$h0",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1845287160,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.2.1577087495.1782215160",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1845287160,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.134669383.1782215161",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1782301560,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_gat_gtag_UA_241053063_1",
+      "value": "1",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1782215220,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clck",
+      "value": "o9uj2r%5E2%5Eg75%5E0%5E2365",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1813751160,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    }
+  ],
+  "origins": []
+}
